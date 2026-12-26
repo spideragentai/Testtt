@@ -1,0 +1,6 @@
+{
+  "name": "Gemini API",
+  "description": "Your AI. Your API Key. A mobile-first personal AI assistant connected directly to the official Google Gemini API.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

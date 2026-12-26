@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="58%">
+      <stop offset="0%" stop-color="#273268" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#171B2B" />
+      <stop offset="100%" stop-color="#0E1016" />
+    </radialGradient>
+    <linearGradient id="starGrad" x1="120" y1="110" x2="395" y2="405" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="42%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92" />
+      <stop offset="35%" stop-color="#93C5FD" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgGlow)" />
+  <circle cx="256" cy="256" r="145" fill="url(#coreGlow)" opacity="0.5" />
+  <path
+    d="M256 92C264 190 322 248 420 256C322 264 264 322 256 420C248 322 190 264 92 256C190 248 248 190 256 92Z"
+    fill="url(#starGrad)"
+    filter="url(#softGlow)"
+  />
+  <path
+    d="M256 172C260 220 292 252 340 256C292 260 260 292 256 340C252 292 220 260 172 256C220 252 252 220 256 172Z"
+    fill="#FFFFFF"
+    fill-opacity="0.32"
+  />
+</svg>
